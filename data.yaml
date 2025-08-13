@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['human', 'product']
+
+roboflow:
+  workspace: product-4luql
+  project: product-fkzez
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/product-4luql/product-fkzez/dataset/3
